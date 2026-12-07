@@ -1,7 +1,13 @@
 gid: assets_config.*.disable_file_actions
 url: /configuration-file/assets_config/*/disable_file_actions/
 title: ''
-description: Prevents renaming, moving and deleting files in this entry. This is
-  the default for any Input that lists this entry in `options.allowed_sources`.
+description: >-
+  This key toggles whether team members can rename, move, and delete files in
+  this *Asset Browser*.
+
+
+  Setting this key to `true` will prevent renaming, moving, and deleting files.
+  Inputs that use this *Asset Browser* follow this setting unless they set their
+  own `options.disable_file_actions_in_file_browser`.
 examples: []
 show_in_navigation: false

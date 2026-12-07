@@ -1,15 +1,10 @@
 gid: type.documentation.url
 url: /configuration-file/types/documentation/url/
 title: ''
-description: >-
-  This key defines the URL for the documentation link at the top of a
-  *Collection browser*.
+description: |-
+  This key defines the URL for a documentation link.
 
-
-  You must define this key for the
-
-  `documentation` object to function.
-
+  You must define this key for the `documentation` object to function.
 
   This key has no default.
 examples:
