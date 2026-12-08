@@ -2,11 +2,29 @@ gid: assets_config.*.options
 url: /configuration-file/assets_config/*/options/
 title: ''
 description: >-
-  This key defines the upload options for this *Asset Browser*, using the same
-  keys as the `options` of a *File Input*.
+  This key defines the upload options for this *Asset Browser*, using a subset
+  of the keys in the `options` of a *File Input*.
 
 
   Inputs that use this *Asset Browser* follow these options unless they set
   their own.
-examples: []
+examples:
+  - description: In this example, we have configured the `product_images` *Asset
+      Browser* to accept only JPEG and PNG files up to 2048 kilobytes, and to
+      resize uploaded images to fit within 1600 by 1600 pixels.
+    language: yaml
+    code: |-
+      assets_config:
+        product_images:
+          path: images/products
+          options:
+            accepts_mime_types:
+              - image/jpeg
+              - image/png
+            max_file_size: 2048
+            resize_style: contain
+            width: 1600
+            height: 1600
+    annotations: []
+    source: /cloudcannon.config.yml
 show_in_navigation: false
