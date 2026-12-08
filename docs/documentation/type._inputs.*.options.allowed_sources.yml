@@ -2,16 +2,13 @@ gid: type._inputs.*.options.allowed_sources
 url: /configuration-file/types/_inputs/*/options/allowed_sources/
 title: ''
 description: >-
-  This key defines which sources and DAMs you are allowed to upload to and
-  browse.
+  This key defines which asset sources this Input can upload to and select files
+  from.
 
 
-  Valid values include `site-files`, the reference key for any DAM connected to
-  your site, and the key of any `assets_config` entry.
-
-
-  If `site-files` is omitted from the array, site files will not be available as
-  an asset source for this input.
+  Values can be `site-files` for your *Site* files, the *Reference Key* of a DAM
+  connected to your *Site*, or the key of an `assets_config` entry. This Input
+  can only use the sources you list.
 examples:
   - description: In this example, we have configured allowed sources for an *Image Input*.
     language: yaml

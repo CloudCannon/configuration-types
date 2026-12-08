@@ -9,7 +9,7 @@ const _DocumentationSchema = z
 		text: z.string().nullable().optional().meta({
 			description: 'The visible text used in the link.',
 		}),
-		icon: IconSchema.nullable().default('auto_stories').optional().meta({
+		icon: IconSchema.nullable().default('help').optional().meta({
 			description: 'The icon displayed next to the link.',
 		}),
 	})

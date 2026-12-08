@@ -1,8 +1,12 @@
 gid: assets_config.*.options
 url: /configuration-file/assets_config/*/options/
 title: ''
-description: This key defines the options for files uploaded to an entry, using
-  the same keys as the `options` of a File Input. An Input that lists this entry
-  in `options.allowed_sources` uses these as defaults.
+description: >-
+  This key defines the upload options for this *Asset Browser*, using the same
+  keys as the `options` of a *File Input*.
+
+
+  Inputs that use this *Asset Browser* follow these options unless they set
+  their own.
 examples: []
 show_in_navigation: false
