@@ -1,0 +1,7 @@
+gid: type._inputs.*.options.hide_preview
+url: /configuration-file/types/_inputs/*/options/hide_preview/
+title: ''
+description: Hides the preview of the selected file, leaving only the path field
+  and its actions.
+examples: []
+show_in_navigation: false
