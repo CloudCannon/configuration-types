@@ -1,0 +1,10 @@
+gid: type._inputs.*.options.allow_folder_select
+url: /configuration-file/types/_inputs/*/options/allow_folder_select/
+title: ''
+description: Allows selecting a folder inside the "Select existing file" file
+  browser modal window. Set to `with_files` to allow selecting a folder or a
+  file, or `without_files` to only allow folders. When empty or unset, defaults
+  to only allowing files. Only applicable to Site files, not supported for DAM
+  sources.
+examples: []
+show_in_navigation: false
